@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Bangladesh Super App Design System */
+    --background: 210 17% 97%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    /* Bangladesh Green - Primary */
+    --primary: 162 100% 21%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Flag Red - Secondary */
+    --secondary: 353 95% 57%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Golden Accent */
+    --accent: 51 100% 50%;
+    --accent-foreground: 0 0% 10%;
+
+    /* Success Green */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 210 17% 95%;
+    --muted-foreground: 0 0% 45%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 31% 91%;
+    --input: 214 31% 91%;
+    --ring: 162 100% 21%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(162 100% 21%), hsl(162 85% 35%));
+    --gradient-secondary: linear-gradient(135deg, hsl(353 95% 57%), hsl(353 85% 65%));
+    --gradient-accent: linear-gradient(135deg, hsl(51 100% 50%), hsl(51 95% 60%));
+    
+    /* Shadows */
+    --shadow-elegant: 0 4px 20px -4px hsl(162 100% 21% / 0.2);
+    --shadow-card: 0 2px 8px -2px hsl(0 0% 0% / 0.1);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 14%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 14%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 162 85% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 353 85% 65%;
+    --secondary-foreground: 0 0% 100%;
+
+    --accent: 51 95% 60%;
+    --accent-foreground: 0 0% 10%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 65%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 162 85% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
